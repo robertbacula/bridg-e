@@ -365,12 +365,162 @@ Matricea SWOT a afacerii **bridg-E** delimitează strict factorii interni (care 
 
 ---
 
+# SECȚIUNEA 5: OBIECTIVELE SMART (Seminar 4)
+
+Obiectivele strategice și operaționale ale **bridg-E S.R.L.** transpun concluziile analizei SWOT în ținte concrete, cuantificabile și încadrate în timp. Fiecare obiectiv îndeplinește cumulativ toate cele cinci criterii **SMART** (*Specific, Măsurabil, Abordabil, Relevant, Încadrat în timp*) și este conectat direct la cel puțin un factor intern sau extern din matricea SWOT.
+
+## 5.1. Obiectivul principal – Descompunere SMART
+
+| Criteriu | Întrebarea de verificare | Aplicare pentru **bridg-E – Obiectivul 1** |
+| :--- | :--- | :--- |
+| **S – Specific** | Ce rezultat vreau să obțin? | Atragerea de companii IMM dezvoltatoare de software abonate plătitoare pe platforma bridg-E |
+| **M – Măsurabil** | Cum știu că l-am atins? | **35 de companii plătitoare active** (peste pragul de rentabilitate de 28 de clienți) |
+| **A – Abordabil** | Cum îl ating și cu ce resurse? | Campanii B2B pe LinkedIn și Google Ads (buget 3.000 lei/lună), listare în GitHub Marketplace și audituri demonstrative gratuite realizate de Product Manager (**Mihai Dobrescu**) cu suportul echipei tehnice |
+| **R – Relevant** | De ce contează pentru firmă? | Combate lipsa de notorietate (**W1**), valorifică cererea generată de Directiva NIS 2 (**O1**) și asigură depășirea pragului de rentabilitate (**S4**) în primul an de la lansare |
+| **T – Încadrat în timp** | Până când? | Până la **31 mai 2028** (primele 12 luni de operare comercială după lansarea oficială) |
+
+> **Formularea completă a Obiectivului 1:**  
+> *„Atragerea a 35 de companii IMM abonate plătitoare până la 31 mai 2028, prin campanii B2B pe LinkedIn și Google Ads cu un buget de 3.000 lei/lună, listare în GitHub Marketplace și audituri demonstrative gratuite realizate de echipa de produs, pentru a combate lipsa de notorietate la debut și a depăși pragul de rentabilitate de 28 de clienți în primul an de funcționare.”*
+
+## 5.2. Portofoliul complet de obiective SMART
+
+| Cod | Obiectiv SMART (formulare completă) | Legătura SWOT | Indicator de măsurare (KPI) |
+| :---: | :--- | :---: | :--- |
+| **OB1** | **Atragerea a 35 de companii IMM abonate plătitoare până la 31 mai 2028**, prin campanii B2B pe LinkedIn și Google Ads (buget 3.000 lei/lună), listare în GitHub Marketplace și audituri demonstrative gratuite realizate de echipa de produs, pentru ca firma să depășească pragul de rentabilitate (28 clienți) în primul an de operare. | **W1, O1, S4** | Număr clienți plătitori activi ($\ge 35$) |
+| **OB2** | **Reducerea cu cel puțin 80% a alertelor false (*false positives*) și menținerea timpului mediu de scanare sub 90 de secunde per Pull Request la cele 10 companii din programul pilot până la 30 aprilie 2027**, prin optimizarea motorului proprietar de *Reachability Analysis* de către echipa CTO și Backend (**Răzvan Iliescu** și **Horia Rusu**), pentru a valida diferențiatorul tehnologic înainte de lansarea comercială. | **S2, S3, S1** | % alerte false filtrate ($\ge 80\%$) și timp mediu scanare/PR ($< 90\text{ s}$) |
+| **OB3** | **Convertirea a minimum 40% (cel puțin 4 din 10) dintre companiile participante la programul Beta Pilot în abonați plătitori pe pachetul Pro (149 €/lună) până la 30 iunie 2027**, prin generarea automată a rapoartelor de conformitate NIS 2 și suport direct *Engineer-to-Engineer* pe Slack asigurat de echipa fondatoare, pentru a valida modelul de monetizare imediat după lansare. | **W1, S5, O2** | Rata de conversie Pilot $\rightarrow$ Plătitor ($\ge 40\%$) |
+| **OB4** | **Obținerea certificării corporative de securitate a informației ISO/IEC 27001 până la 31 august 2028**, cu un buget alocat de 25.000 lei din veniturile reinvestite și asistența unui auditor extern acreditat coordonat de Administratorul Unic (**Robert Bacula**), pentru a elimina reticența companiilor față de accesul la codul sursă proprietar și a debloca contracte Enterprise. | **W4, T2, O1** | Certificat ISO/IEC 27001 emis |
+| **OB5** | **Atingerea unui portofoliu de 120 de clienți plătitori activi (venit anual recurent ~214.560 €) până la 31 mai 2029**, prin extinderea vânzărilor consultative în România și regiunea CEE cu un buget de marketing de 4.500 lei/lună și parteneriate cu incubatoare/auditori externi, pentru a atinge cota de piață țintă (SOM) din Anul 2. | **O1, O4, S4** | Clienți activi ($120$) și ARR ($\ge 214.560\text{ €}$) |
+
+---
+
+# SECȚIUNEA 6: PLANIFICAREA ACTIVITĂȚILOR, GRAFICUL GANTT ȘI RISCURILE (Seminar 4)
+
+## 6.1. Planificarea activităților (început: luni, 1 februarie 2027)
+
+Planul de implementare acoperă **26 de săptămâni** (`01.02.2027 – 30.07.2027`) și include atât **activitățile juridico-administrative de înființare a societății (`A1`–`A3`)**, cât și **activitățile operaționale, tehnice și comerciale de lansare (`A4`–`A12`)**.
+
+> **Notă calendaristică privind sărbătorile legale (2027):**  
+> În calculul duratelor și al datelor de finalizare s-a ținut cont de zilele libere legale din România în intervalul februarie–iulie 2027: **30 aprilie 2027** (Vinerea Mare – S13), **3 mai 2027** (A doua zi de Paște – S14, săptămână cu 4 zile lucrătoare), **1 iunie 2027** (Ziua Copilului – S18, săptămână cu 4 zile lucrătoare) și **21 iunie 2027** (A doua zi de Rusalii – S21, săptămână cu 4 zile lucrătoare).
+
+| Cod | Activitate | Descriere și rezultat (livrabil concret) | Durata (săpt.) | Resurse (oameni, echipamente, bani) | Început | Final | Responsabil |
+| :---: | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
+| **A1** | Rezervarea denumirii, redactarea actului constitutiv și stabilirea sediului | Rezervare denumire ONRC, redactare Act Constitutiv pentru 5 asociați, contract de comodat pentru sediu. **Rezultat:** dosar complet semnat pentru depunere | 1 | Administratorul; taxe rezervare și redactare (~300 lei) | 01.02.2027 | 05.02.2027 | **Robert Bacula** |
+| **A2** | Depunerea capitalului social și înmatricularea firmei la ONRC | După A1: depunerea capitalului social de 2.000 lei (400 lei × 5 asociați), depunerea dosarului la ONRC. **Rezultat:** Certificat de Înregistrare (CUI) și Certificat Constatator | 2 | Administratorul; 2.000 lei capital social; taxe ONRC (~500 lei) | 08.02.2027 | 19.02.2027 | **Robert Bacula** |
+| **A3** | Deschiderea contului bancar, înregistrarea TVA și contractarea contabilității | După A2: deschidere cont bancar SRL, obținere cod de TVA, semnare contract cu cabinet CECCAR. **Rezultat:** cont bancar activ, cod TVA și evidență contabilă | 1 | Product Manager; servicii contabile (1.250 lei/lună) | 22.02.2027 | 26.02.2027 | **Mihai Dobrescu** |
+| **A4** | Achiziționarea echipamentelor, licențelor și configurarea infrastructurii cloud | După A2 (paralel cu A3): achiziție laptopuri/stații de lucru, licențe software, provizionare clustere AWS & Hetzner Europe. **Rezultat:** infrastructură cloud și mediu dev funcționale | 2 | Lead Cloud Architect; 25.000 lei echipamente + 3.500 lei/lună cloud | 22.02.2027 | 05.03.2027 | **Robert Bacula** |
+| **A5** | Dezvoltarea nucleului de scanare statică (SAST/SCA) și *Reachability Analysis* | După A3 și în paralel cu A4: implementare parsere AST (Tree-sitter/Semgrep), corelare CVE (NVD/OSV.dev) și motor filtrare alerte false. **Rezultat:** motor de scanare funcțional | 7 | CTO + asistență backend; licențe și API-uri (1.500 lei/lună) | 01.03.2027 | 16.04.2027 | **Răzvan Iliescu** |
+| **A6** | Construirea API-urilor backend și a conectorilor 1-Click GitHub și GitLab | După A4 (paralel cu A5): microservicii în Go/Python, webhooks OAuth, baze de date PostgreSQL/ClickHouse și generator automat de Pull Requests. **Rezultat:** API și conectori Git funcționali | 6 | Lead Backend Engineer; servere test AWS/Hetzner | 08.03.2027 | 16.04.2027 | **Horia Rusu** |
+| **A7** | Dezvoltarea interfeței web (Dashboard SaaS) și a modulului de rapoarte NIS 2 | În paralel cu A5 și A6: interfață React/TypeScript, vizualizare risc vulnerabilități, integrare plăți Stripe și export PDF rapoarte NIS 2. **Rezultat:** aplicație web completă | 6 | Lead Frontend & Fullstack; unelte UI/design | 15.03.2027 | 23.04.2027 | **Grasu George Sebastian** |
+| **A8** | Testarea internă de securitate, integrare și performanță ($<90\text{ s}$/PR) | După A5, A6 și A7: testare end-to-end pe 50 repozitorii open-source, optimizare latență sub 90s, audit intern OWASP *(S13 include Vinerea Mare, S14 A doua zi de Paște)*. **Rezultat:** versiune MVP validată intern | 2 | Toată echipa tehnică; medii izolate de staging | 26.04.2027 | 07.05.2027 | **Răzvan Iliescu** |
+| **A9** | Derularea programului Beta Pilot cu 10 companii software și remedierea erorilor | După A8: onboarding 10 IMM-uri partenere gratuite, colectare feedback pe Slack, calibrare filtru alerte false *(S18 include Ziua Copilului)*. **Rezultat:** raport de testare pilot și versiune v1.0 stabilă | 4 | Lead Backend + echipa; 10 companii pilot; buget compute elastic (~500 lei) | 10.05.2027 | 04.06.2027 | **Horia Rusu** |
+| **A10** | Realizarea site-ului de prezentare, documentației tehnice și materialelor promo | În paralel cu A9: landing page, documentație API/onboarding, 5 demo-uri video și articole tehnice DevRel *(S18 include Ziua Copilului)*. **Rezultat:** site publicat și kit de lansare | 3 | Lead Frontend + Product Manager; buget design/conținut (3.000 lei) | 17.05.2027 | 04.06.2027 | **Grasu George Sebastian** |
+| **A11** | Lansarea oficială a platformei bridg-E și publicarea în GitHub Marketplace | După A9 și A10: activare planuri plătite Stripe, publicare aplicație în GitHub Marketplace & GitLab Partners, lansare campanii LinkedIn/Google Ads. **Rezultat:** platformă live comercial și primi clienți plătitori | 2 | Întreaga echipă; buget lansare & ads (3.000 lei) | 07.06.2027 | 18.06.2027 | **Mihai Dobrescu** |
+| **A12** | Desfășurarea campaniei de vânzări consultative B2B și audituri demo gratuite | După A11: outreach direct către CTO-uri (30 contactări/săpt.), audituri demo gratuite pe repozitorii publice, conversie pilot $\rightarrow$ Pro *(S21 include A doua zi de Rusalii)*. **Rezultat:** minimum 12 clienți plătitori activi (vânzările continuă ulterior) | 6 | Product & Growth Manager + suport CTO la demo; buget ads (4.500 lei) | 21.06.2027 | 30.07.2027 | **Mihai Dobrescu** |
+
+---
+
+## 6.2. Graficul Gantt
+
+### Reprezentarea vizuală pe săptămâni (`S1`–`S26`, de la 1 februarie 2027)
+
+Codificare cromatică conform cerințelor:
+- 🔴 **Roșu:** Înființare firmă și achiziții (`A1`–`A4`)
+- 🔵 **Albastru:** Dezvoltare software și testare (`A5`–`A9`)
+- 🟠 **Portocaliu:** Promovare și documentație (`A10`)
+- 🟢 **Verde:** Lansare oficială și vânzări B2B (`A11`–`A12`)
+
+| Activitate | S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 | S19 | S20 | S21 | S22 | S23 | S24 | S25 | S26 |
+| :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **A1** – Rezervare denumire & act constitutiv | 🔴 | | | | | | | | | | | | | | | | | | | | | | | | | |
+| **A2** – Capital social & înmatriculare ONRC | | 🔴 | 🔴 | | | | | | | | | | | | | | | | | | | | | | | |
+| **A3** – Cont bancar, cod TVA & contabilitate | | | | 🔴 | | | | | | | | | | | | | | | | | | | | | | |
+| **A4** – Echipamente, licențe & cloud AWS/Hetzner | | | | 🔴 | 🔴 | | | | | | | | | | | | | | | | | | | | | |
+| **A5** – Motor scanare SAST/SCA & Reachability | | | | | 🔵 | 🔵 | 🔵 | 🔵 | 🔵 | 🔵 | 🔵 | | | | | | | | | | | | | | | |
+| **A6** – API backend & conectori GitHub/GitLab | | | | | | 🔵 | 🔵 | 🔵 | 🔵 | 🔵 | 🔵 | | | | | | | | | | | | | | | |
+| **A7** – Dashboard SaaS & rapoarte NIS 2 | | | | | | | 🔵 | 🔵 | 🔵 | 🔵 | 🔵 | 🔵 | | | | | | | | | | | | | | |
+| **A8** – Testare internă & performanță (<90s) | | | | | | | | | | | | | 🔵 | 🔵 | | | | | | | | | | | | |
+| **A9** – Program Beta Pilot (10 companii) | | | | | | | | | | | | | | | 🔵 | 🔵 | 🔵 | 🔵 | | | | | | | | |
+| **A10** – Site prezentare & materiale promovare | | | | | | | | | | | | | | | | 🟠 | 🟠 | 🟠 | | | | | | | | |
+| **A11** – Lansare oficială & GitHub Marketplace | | | | | | | | | | | | | | | | | | | 🟢 | 🟢 | | | | | | |
+| **A12** – Vânzări consultative B2B & demo-uri | | | | | | | | | | | | | | | | | | | | | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
+
+```mermaid
+gantt
+    title Graficul Gantt bridg-E S.R.L. (1 februarie 2027 – 30 iulie 2027)
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d.%m
+
+    section Înființare și Achiziții
+    A1 Rezervare denumire și act constitutiv :a1, 2027-02-01, 5d
+    A2 Capital social și înmatriculare ONRC  :a2, 2027-02-08, 12d
+    A3 Cont bancar, TVA și contabilitate     :a3, 2027-02-22, 5d
+    A4 Echipamente, licențe și cloud AWS     :a4, 2027-02-22, 12d
+
+    section Dezvoltare și Testare
+    A5 Motor SAST/SCA și Reachability        :a5, 2027-03-01, 47d
+    A6 API backend și conectori Git          :a6, 2027-03-08, 40d
+    A7 Dashboard SaaS și rapoarte NIS 2      :a7, 2027-03-15, 40d
+    A8 Testare internă și performanță        :a8, 2027-04-26, 12d
+    A9 Program Beta Pilot (10 companii)      :a9, 2027-05-10, 26d
+
+    section Promovare
+    A10 Site prezentare și materiale promo   :a10, 2027-05-17, 19d
+
+    section Lansare și Vânzări
+    A11 Lansare oficială și Marketplace      :a11, 2027-06-07, 12d
+    Lansare Comercială bridg-E v1.0          :milestone, m1, 2027-06-07, 0d
+    A12 Vânzări consultative B2B             :a12, 2027-06-21, 40d
+```
+
+---
+
+## 6.3. Analiza și Registrul Riscurilor
+
+Conform metodologiei de management al riscurilor (ISO 31000:2018 și PMBOK ed. 7), fiecare risc identificat este evaluat pe o scară de la **1 la 5** pentru **Probabilitate (`P`)** și **Impact (`I`)**, calculând **Indicele de risc (`P × I`)**. Încadrarea în matrice determină strategia de răspuns:
+- **`P` ridicat (3–5) & `I` ridicat (3–5)** $\rightarrow$ **Evitare** *(schimbăm planul pentru a elimina cauza)*
+- **`P` ridicat (3–5) & `I` scăzut (1–2)** $\rightarrow$ **Reducere** *(măsuri preventive de diminuare)*
+- **`P` scăzut (1–2) & `I` ridicat (3–5)** $\rightarrow$ **Transfer** *(externalizare, asigurare, SLA contractual)*
+- **`P` scăzut (1–2) & `I` scăzut (1–2)** $\rightarrow$ **Acceptare (Tolerare)** *(monitorizare periodică)*
+
+| Cod | Risc identificat | Categorie | P | I | P×I | Strategie | Măsura concretă de răspuns |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **R1** | Companiile IMM adoptă platforma mai lent decât s-a estimat din cauza reticenței față de un brand nou | De piață | 3 | 4 | **12** | **Evitare** | Nu escaladăm bugetul de marketing plătit înainte de a obține 10 companii pilot mulțumite și 3 studii de caz publicate; folosim modelul Free Trial 14 zile fără card bancar |
+| **R2** | Căderea serverelor cloud sau pierderea datelor și a rapoartelor de scanare | Tehnologic | 2 | 5 | **10** | **Transfer** | Găzduire pe AWS & Hetzner Europe cu garanție de funcționare (SLA 99,95%), replicare multi-zonă, backup automat zilnic și asigurare cibernetică dedicată |
+| **R3** | Incident de confidențialitate sau neconformitate GDPR privind accesul temporar la codul sursă al clienților | Legal și etic | 2 | 5 | **10** | **Transfer** | Procesare strict efemeră în memorie (RAM) fără stocarea codului sursă pe disc, contract cu un consultant GDPR/DPO extern și poliță de răspundere profesională |
+| **R4** | Motorul inițial generează un număr prea mare de alerte false (*false positives*), afectând experiența programatorilor | Tehnologic | 3 | 3 | **9** | **Evitare** | Implementarea algoritmului de *Reachability Analysis* încă din MVP și validarea obligatorie pe minimum 50 de repozitorii open-source înainte de deschiderea programului pilot |
+| **R5** | Concurenții mari (Snyk, GitHub Advanced Security) reduc agresiv prețurile pentru IMM-uri | De piață | 3 | 3 | **9** | **Evitare** | Nu concurăm frontal pe piața globală generalistă; ne poziționăm pe nișa CEE cu rapoarte automate de conformitate NIS 2 și suport nativ *Engineer-to-Engineer* în română și engleză |
+| **R6** | Indisponibilitatea temporară sau plecarea unui membru tehnic cheie din echipă | Operațional | 2 | 4 | **8** | **Transfer** | Documentație tehnică standardizată a tuturor microserviciilor, revizuire încrucișată a codului între cei 5 asociați și contract-cadru cu o firmă/contractor de suport tehnic la cerere |
+| **R7** | Creșterea necontrolată a costurilor de compute serverless (AWS Fargate) la scanarea unor repozitorii foarte mari | Financiar | 4 | 2 | **8** | **Reducere** | Scanare incrementală strict pe modificările (*diff*) din Pull Request, limitarea dimensiunii maxime per job și alerte automate de buget în AWS CloudWatch |
+| **R8** | Întârzierea dezvoltării conectorilor pentru toate platformele Git înainte de termenul de lansare | Tehnologic | 3 | 2 | **6** | **Reducere** | Versiunea de lansare (v1.0) include exclusiv GitHub și GitLab (acoperind >85% din piața țintă), urmând ca suportul pentru Bitbucket să fie livrat ca actualizare post-lansare |
+| **R9** | Modificări ale politicilor API sau restricții impuse de GitHub/GitLab pentru aplicațiile din Marketplace | Legal și etic | 2 | 3 | **6** | **Transfer** | Integrare exclusivă prin API-uri oficiale OAuth/Webhooks și oferirea opțiunii de CLI / container Docker autonom (*self-hosted runner*) pentru eliminarea dependenței unice de Marketplace |
+| **R10** | Întârzieri minore la încasarea facturilor emise prin transfer bancar pentru clienții B2B | Financiar | 2 | 2 | **4** | **Acceptare** | Încasare automată cu cardul prin Stripe pentru planurile Starter și Pro; verificare lunară a scadențelor și notificări automate pentru plățile prin ordin de plată |
+
+---
+
 # CORELAREA ELEMENTELOR ȘI CONCLUZII DE IMPLEMENTARE
 
-1. **Corelația Resurse – Costuri – Activități**:
-   - Toate resursele cheie menționate în Canvas (platforma software, cei 5 asociați, serverele cloud) se regăsesc riguros în structura costurilor (chirie sediu, servere AWS, mentenanță licențe, salarii).
-   - Activitățile zilnice de cercetare a vectorilor de atac și optimizare a algoritmului alimentează direct propunerea de valoare (acuratețe ridicată, alerte utile, fără timpi morți), servind cu exactitate segmentele de companii SaaS și software houses.
+1. **Corelația Resurse – Costuri – Activități – Obiective**:
+   - Toate resursele cheie menționate în Canvas (platforma software, cei 5 asociați, serverele cloud) se regăsesc riguros în structura costurilor (chirie sediu, servere AWS, mentenanță licențe, salarii) și sunt alocate explicit în tabelul de activități (`A1`–`A12`).
+   - Activitățile zilnice de cercetare a vectorilor de atac și optimizare a algoritmului alimentează direct obiectivele SMART (`OB2`, `OB3`) și propunerea de valoare (acuratețe ridicată, alerte utile, fără timpi morți), servind cu exactitate segmentele de companii SaaS și software houses.
+   - Fiecare obiectiv SMART răspunde direct punctelor tari, punctelor slabe, oportunităților și amenințărilor din Analiza SWOT, iar registrul de riscuri (`R1`–`R10`) protejează atingerea acestora pe întreaga durată a lansării.
 2. **Respectarea normelor de conformitate universitară**:
    - Cifrele legate de TAM/SAM/SOM sunt calculate matematic și ancorate în datele oficiale emise de INS, Eurostat și asociațiile patronale (ANIS).
    - Analiza SWOT respectă delimitarea strictă între factorii interni (controlabili de firmă) și factorii externi (necontrolabili de firmă, susținuți cu surse verificabile).
-   - Structura respectă în totalitate cerințele formale din ghidurile de Seminar 1, 2 și 3 pentru proiectul **Antreprenoriat și Inovare (ANI)**.
+   - Obiectivele respectă integral criteriile SMART (Doran, 1981), graficul Gantt transpune fidel planificarea pe 26 de săptămâni cu evidențierea sărbătorilor legale, iar evaluarea riscurilor respectă metodologia ISO 31000:2018 și PMBOK (ed. 7).
+   - Structura respectă în totalitate cerințele formale din ghidurile de Seminar 1, 2, 3 și 4 pentru proiectul **Antreprenoriat și Inovare (ANI)**.
+
+---
+
+# BIBLIOGRAFIE
+
+1. **Doran, G. T. (1981)** – *There’s a S.M.A.R.T. way to write management's goals and objectives*, Management Review, 70(11), 35–36.
+2. **ISO (2018)** – *ISO 31000:2018 Risk management – Guidelines*, International Organization for Standardization.
+3. **Project Management Institute (2021)** – *A guide to the project management body of knowledge (PMBOK guide)* (ed. a 7-a), PMI.
+4. **IBM Security (2024)** – *Cost of a Data Breach Report 2024*.
+5. **Sonatype (2024)** – *State of the Software Supply Chain Report 2023/2024*.
+6. **Veracode (2024)** – *State of Software Security 2024*.
+7. **ISC2 (2024)** – *Cybersecurity Workforce Study 2024*.
+8. **Parlamentul European & Consiliul UE** – *Directiva (UE) 2022/2555 (NIS 2)* și *Regulamentul (UE) 2022/2554 (DORA)*.
+9. **ANIS România (2024)** – *Studiul privind impactul industriei de software și servicii IT în economia României*.
+10. **Legislație Națională** – Legea societăților nr. 31/1990 republicată, Legea nr. 227/2015 privind Codul Fiscal (cu modificările prin OUG 115/2023), Legea nr. 239/2025.
