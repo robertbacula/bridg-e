@@ -87,18 +87,21 @@ Calculul pieței a fost realizat utilizând metodologia **Top-Down** combinată 
 
 ```text
 ├── README.md                  # Prezentarea generală a proiectului și a echipei
-├── Proiect_bridg-E_ANI.md     # Documentul complet al proiectului (S1 + S2 + S3 + S4)
+├── Proiect_bridg-E_ANI.md     # Documentul complet al proiectului (S1 + S2 + S3 + S4 + S5)
 │   ├── Secțiunea 0: Cercetarea Preliminară & Arborele Problemei
 │   ├── Secțiunea 1: Identificarea și Înființarea Afacerii
 │   ├── Secțiunea 2: Segmentarea și Dimensionarea Pieței (TAM/SAM/SOM)
 │   ├── Secțiunea 3: Modelul de Afaceri (Business Model Canvas)
 │   ├── Secțiunea 4: Analiza SWOT
 │   ├── Secțiunea 5: Obiectivele SMART
-│   └── Secțiunea 6: Planificarea Activităților (26 săpt.), Graficul Gantt & Riscurile
+│   ├── Secțiunea 6: Planificarea Activităților (26 săpt.), Graficul Gantt & Riscurile
+│   ├── Secțiunea 7: Planul Financiar (Investiție, Buget An 1, P&L 3 ani, Break-Even)
+│   └── Secțiunea 8: Sinteza Planului & Pregătirea Prezentării Finale (10 slide-uri)
 ├── ANI_S1.pdf                 # Ghid metodologic Seminar 1 (Cercetare preliminară & Înființare)
 ├── ANI_S2.pdf                 # Ghid metodologic Seminar 2 (Segmentare & Dimensionare piață)
 ├── ANI_S3.pdf                 # Ghid metodologic Seminar 3 (Business Model Canvas & Analiză SWOT)
-└── ANI_S4.pdf                 # Ghid metodologic Seminar 4 (Obiective SMART, Activități, Gantt & Riscuri)
+├── ANI_S4.pdf                 # Ghid metodologic Seminar 4 (Obiective SMART, Activități, Gantt & Riscuri)
+└── ANI_S5.pdf                 # Ghid metodologic Seminar 5 (Planul Financiar & Prezentarea Finală)
 ```
 
 ---
@@ -115,14 +118,16 @@ Calculul pieței a fost realizat utilizând metodologia **Top-Down** combinată 
 
 ## 📚 Bibliografie & Surse Statistice
 
-1. **Doran, G. T. (1981)** – *There’s a S.M.A.R.T. way to write management's goals and objectives*, Management Review, 70(11), 35–36.
-2. **ISO (2018)** – *ISO 31000:2018 Risk management – Guidelines*, International Organization for Standardization.
-3. **Project Management Institute (2021)** – *A guide to the project management body of knowledge (PMBOK guide)* (ed. a 7-a), PMI.
-4. **IBM Security (2024)** – *Cost of a Data Breach Report 2024*
-5. **Sonatype (2024)** – *State of the Software Supply Chain, 10th Annual Edition*
-6. **Veracode (2024)** – *State of Software Security Report 2024*
-7. **ISC2 (2024)** – *Cybersecurity Workforce Study 2024*
-8. **Parlamentul European & Consiliul UE** – *Directiva (UE) 2022/2555 privind măsuri pentru un nivel comun ridicat de securitate cibernetică în Uniune (Directiva NIS 2)*
-9. **ANIS România (2024)** – *Studiul privind impactul industriei de software și servicii IT în economia României*
-10. **Legislație Națională** – Legea societăților nr. 31/1990 republicată, Legea nr. 227/2015 privind Codul Fiscal, Legea nr. 239/2025.
+1. **Barbu, A. (2022)** – *Antreprenoriat. Îndrumar pentru lucrări practice*, Editura POLITEHNICA PRESS.
+2. **Byers, T. H., Dorf, R. C., & Nelson, A. J. (2015)** – *Technology ventures: From idea to enterprise* (ed. a 4-a), McGraw-Hill Education.
+3. **Doran, G. T. (1981)** – *There’s a S.M.A.R.T. way to write management's goals and objectives*, Management Review, 70(11), 35–36.
+4. **ISO (2018)** – *ISO 31000:2018 Risk management – Guidelines*, International Organization for Standardization.
+5. **Project Management Institute (2021)** – *A guide to the project management body of knowledge (PMBOK guide)* (ed. a 7-a), PMI.
+6. **IBM Security (2024)** – *Cost of a Data Breach Report 2024*
+7. **Sonatype (2024)** – *State of the Software Supply Chain, 10th Annual Edition*
+8. **Veracode (2024)** – *State of Software Security Report 2024*
+9. **ISC2 (2024)** – *Cybersecurity Workforce Study 2024*
+10. **Parlamentul European & Consiliul UE** – *Directiva (UE) 2022/2555 privind măsuri pentru un nivel comun ridicat de securitate cibernetică în Uniune (Directiva NIS 2)*
+11. **ANIS România (2024)** – *Studiul privind impactul industriei de software și servicii IT în economia României*
+12. **Legislație Națională** – Legea societăților nr. 31/1990 republicată, Legea nr. 227/2015 privind Codul Fiscal, Legea nr. 239/2025, H.G. nr. 146/2026.
 

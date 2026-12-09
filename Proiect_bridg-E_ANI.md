@@ -349,7 +349,7 @@ Tabelul de mai jos sintetizează cele 9 blocuri constructive ale modelului de af
 | **RESURSE CHEIE** | | | **CANALE** | |
 | **Ce ne trebuie ca să livrăm valoarea?**<br><br>1. **Platforma Software bridg-E**: Codul proprietar, motoarele de analiză sintactică și algoritmii de reducere a alertelor false.<br><br>2. **Echipa fondatoare (Resurse Umane)**: Cei 5 asociați specializați (Lead Architect, CTO securitate, Backend Engineer, Product Manager, Fullstack Engineer).<br><br>3. **Infrastructură de calcul în Cloud**: Servere securizate izolate pentru execuția scanărilor de cod, baze de date cu înaltă disponibilitate.<br><br>4. **Proprietate intelectuală & Licențe**: Reguli de parsare, documentație tehnică, baze de date interne cu vulnerabilități și semnături. | | | **Cum află clienții de noi, cum cumpără, cum primesc produsul?**<br><br>1. **GitHub Marketplace & GitLab Partners**: Prezență directă în magazinul oficial de aplicații pentru instalare printr-un clic.<br><br>2. **Vânzări directe consultative (Outbound către CTO-uri)**: Mesaje personalizate și audituri demonstrative gratuite pe un repozitoriu public al clientului.<br><br>3. **Marketing prin conținut tehnic (DevRel)**: Articole aprofundate de inginerie, ghiduri practice de securitate pe Dev.to, Medium și LinkedIn.<br><br>4. **Participări la conferințe de securitate și DevOps**: Sponsorizări la conferințe de profil (*DefCamp*, *DevTalks*, *OWASP Meetups*). | |
 | **STRUCTURA COSTURILOR** | | | **FLUXURI DE VENITURI** | |
-| **Care sunt cele mai mari costuri? Care sunt fixe, care variabile?**<br><br>• **Costuri Fixe**:<br>1. *Chirie și utilități birou sediu*: 2.250 lei / lună (450 €).<br>2. *Găzduire servere cloud de bază (infrastructură permanentă)*: 3.500 lei / lună (700 €).<br>3. *Abonamente unelte software, licențe și API-uri securitate*: 1.500 lei / lună (300 €).<br>4. *Servicii externalizate de contabilitate și consultanță juridică*: 1.250 lei / lună (250 €).<br>5. *Remunerații / salarii de bază asociați (după primele 6 luni)*: 30.000 lei / lună (5 asociați × 6.000 lei brut).<br><br>• **Costuri Variabile**:<br>1. *Consum elastic de compute (AWS Fargate / containere la cerere)*: Scalabil direct cu numărul de repozitorii scanate (aprox. 15 lei / client / lună).<br>2. *Comisioane de procesare plăți bancare / Stripe*: 1,5% + 0,25 € per tranzacție de card.<br>3. *Buget flexibil de promovare digitală (Google Ads, LinkedIn B2B)*: 2.500 lei – 5.000 lei / lună. | | | **Pentru ce plătesc clienții, cât și cum?**<br><br>• **Abonament SaaS lunar / anual cu plata online prin card bancar (Stripe) sau transfer bancar cu factură fiscală**:<br><br>1. **Tier Starter (pentru echipe mici de până la 5 dev)**:<br>   - **79 € / lună** (sau 790 € / an cu 2 luni gratuite). Include scanare automată SAST, Secret Shield și SCA nelimitat.<br><br>2. **Tier Pro (pentru IMM-uri în creștere, 6–20 dev)**:<br>   - **149 € / lună** (sau 1.490 € / an). Include tot din Starter + Motor de prioritizare inteligentă, Pull Requests automate de remediere și rapoarte de conformitate NIS 2.<br><br>3. **Tier Enterprise (peste 20 dev sau cerințe speciale)**:<br>   - **349 € / lună** (sau 3.490 € / an). Include suport SLA dedicat, scanare privată on-premise și 1 sesiune trimestrială de consultanță cu experții echipei. | |
+| **Care sunt cele mai mari costuri? Care sunt fixe, care variabile?**<br><br>• **Costuri Fixe**:<br>1. *Chirie și utilități birou sediu*: 2.250 lei / lună (450 €).<br>2. *Găzduire servere cloud de bază (infrastructură permanentă)*: 3.500 lei / lună (700 €).<br>3. *Abonamente unelte software, licențe și API-uri securitate*: 1.500 lei / lună (300 €).<br>4. *Servicii externalizate de contabilitate și consultanță juridică*: 1.250 lei / lună (250 €).<br>5. *Salariu inginer DevSecOps & Support (Anul 1)*: 8.180 lei / lună (8.000 lei brut + 2,25% CAM) și *remunerații asociați (începând cu Anul 2)*: 30.675 lei / lună (5 asociați × 6.000 lei brut + 2,25% CAM).<br><br>• **Costuri Variabile**:<br>1. *Consum elastic de compute (AWS Fargate / containere la cerere)*: Scalabil direct cu numărul de repozitorii scanate (aprox. 15 lei / client / lună).<br>2. *Comisioane de procesare plăți bancare / Stripe*: 1,5% + 0,25 € per tranzacție de card.<br>3. *Buget flexibil de promovare digitală (Google Ads, LinkedIn B2B)*: 2.500 lei – 5.000 lei / lună. | | | **Pentru ce plătesc clienții, cât și cum?**<br><br>• **Abonament SaaS lunar / anual cu plata online prin card bancar (Stripe) sau transfer bancar cu factură fiscală**:<br><br>1. **Tier Starter (pentru echipe mici de până la 5 dev)**:<br>   - **79 € / lună** (sau 790 € / an cu 2 luni gratuite). Include scanare automată SAST, Secret Shield și SCA nelimitat.<br><br>2. **Tier Pro (pentru IMM-uri în creștere, 6–20 dev)**:<br>   - **149 € / lună** (sau 1.490 € / an). Include tot din Starter + Motor de prioritizare inteligentă, Pull Requests automate de remediere și rapoarte de conformitate NIS 2.<br><br>3. **Tier Enterprise (peste 20 dev sau cerințe speciale)**:<br>   - **349 € / lună** (sau 3.490 € / an). Include suport SLA dedicat, scanare privată on-premise și 1 sesiune trimestrială de consultanță cu experții echipei. | |
 
 ---
 
@@ -498,29 +498,176 @@ Conform metodologiei de management al riscurilor (ISO 31000:2018 și PMBOK ed. 7
 
 ---
 
+# SECȚIUNEA 7: PLANUL FINANCIAR (Seminar 5)
+
+## 7.0. Ipoteze de lucru și cadru fiscal
+
+- **Regim TVA și curs de referință:** Conform Secțiunii 1.7, **bridg-E S.R.L.** este **plătitoare de TVA** încă de la înființare. Întrucât TVA-ul aferent achizițiilor de echipamente, licențe și servicii cloud este deductibil/recuperabil 100%, iar TVA-ul facturat clienților B2B este virat către bugetul de stat, **toate sumele din planul financiar sunt exprimate în valori nete (fără TVA)**, la un curs de referință constant de **1 EUR = 5,00 lei**.
+- **Perioada de operare Anul 1:** Lansarea comercială are loc în **iunie 2027** (activitatea `A11`), astfel încât primul an de funcționare comercială acoperă intervalul **iunie 2027 – mai 2028** (12 luni).
+- **Politica salarială:** Pentru îndeplinirea condiției legale de încadrare ca microîntreprindere (minimum un salariat cu normă întreagă), în Anul 1 firma angajează **1 inginer DevSecOps & Support** cu salariu brut de **8.000 lei/lună** (cost total pentru angajator incluzând contribuția asiguratorie pentru muncă de 2,25%: $8.000 \times 1,0225 = \mathbf{8.180\text{ lei/lună}}$; reper legal: salariul minim brut garantat în plată de 4.325 lei conform H.G. nr. 146/2026). Cei 5 asociați nu își acordă remunerații salariale în Anul 1, activând salariile de bază (câte 6.000 lei brut/asociat, cost total angajator $5 \times 6.000 \times 1,0225 = 30.675\text{ lei/lună}$) începând cu **Anul 2**.
+- **Tarif de referință și cost variabil unitar:** Se utilizează pachetul de referință **Pro** (**149 € / lună = 745 lei / lună** fără TVA), identic cu baza de calcul a segmentului SOM (Secțiunea 2.4). Costul variabil unitar este de **28 lei / client / lună** (15 lei consum elastic AWS Fargate + 13 lei comision procesare plăți Stripe: $1,5\% \times 745 + 1,25\text{ lei}$).
+- **Regim de impozitare (Legea nr. 227/2015):** În **Anul 1**, veniturile sunt sub plafonul de 100.000 EUR (500.000 lei), iar firma are 1 angajat, deci aplică impozitul pe veniturile microîntreprinderilor de **1% din venituri**. Începând cu **Anul 2**, veniturile depășesc plafonul de 100.000 EUR, firma trecând automat la **impozit pe profit de 16%**.
+
+---
+
+## 7.1. Sursele de finanțare
+
+Pentru acoperirea investiției inițiale și a capitalului de lucru din primele 9 luni deficitare, **bridg-E S.R.L.** combină capitalul propriu al asociaților cu o finanțare de tip **Business Angel** (care aduce, pe lângă capital, acces direct la rețeaua de CTO-uri și companii software din România și CEE).
+
+| Sursă de finanțare | Descriere și condiții | Suma (lei) | Pondere |
+| :--- | :--- | :---: | :---: |
+| **Aportul asociaților** | Capital social subscris și vărsat (`2.000 lei` – 400 lei × 5 asociați) + împrumut asociați către societate (`42.800 lei` – 8.560 lei × 5 asociați, rambursabil din profiturile viitoare) | **44.800** | **35,9%** |
+| **Investiție Business Angel** | Finanțare privată în schimbul cedării unei cote de **15%** din părțile sociale (aport de capital + mentorat comercial B2B) | **80.000** | **64,1%** |
+| **TOTAL SURSE DE FINANȚARE** | | **124.800** | **100,0%** |
+
+---
+
+## 7.2. Dimensionarea investiției
+
+| Element de investiție | Cantitate | Preț unitar net (lei) | Valoare totală netă (lei) |
+| :--- | :---: | :---: | :---: |
+| **I. Active corporale** | | | **26.500** |
+| Laptopuri de dezvoltare (echipament tehnic fondatori) | 5 | 4.500 | 22.500 |
+| Monitoare profesionale | 5 | 800 | 4.000 |
+| **II. Active necorporale** | | | **7.500** |
+| Licențe software, unelte securitate și API-uri (an 1) | 1 | 3.000 | 3.000 |
+| Site web de prezentare, identitate vizuală și materiale demo | 1 | 3.000 | 3.000 |
+| Înregistrarea mărcii „bridg-E” la OSIM (estimare) | 1 | 1.500 | 1.500 |
+| **III. Cheltuieli de înființare** | | | **800** |
+| Rezervare denumire, redactare act constitutiv și taxe ONRC | 1 | 800 | 800 |
+| **IV. Capital de lucru** | | | **90.000** |
+| Acoperirea pierderilor lunare din lunile 1–9 (`88.929 lei` din tabelul lunar, rotunjit cu marjă de siguranță) | — | — | 90.000 |
+| **TOTAL INVESTIȚIE NECESARĂ** | | | **124.800** |
+
+---
+
+## 7.3. Veniturile și cheltuielile pe luni (Anul 1: iunie 2027 – mai 2028)
+
+### Structura cheltuielilor fixe lunare în Anul 1:
+1. **Salariu inginer DevSecOps & Support** (8.000 lei brut + 2,25% CAM): **8.180 lei / lună**
+2. **Găzduire servere cloud de bază (AWS & Hetzner Europe)**: **3.500 lei / lună**
+3. **Marketing și promovare digitală B2B (LinkedIn Ads & Google Ads)**: **3.000 lei / lună**
+4. **Chirie și utilități birou / coworking**: **2.250 lei / lună**
+5. **Abonamente unelte software, licențe și API-uri securitate**: **1.500 lei / lună**
+6. **Servicii externalizate de contabilitate și consultanță juridică (CECCAR)**: **1.250 lei / lună**
+- **TOTAL CHELTUIELI FIXE LUNARE (Anul 1):** **19.680 lei / lună**
+
+### Justificarea evoluției vânzărilor (Anul 1):
+Pornirea comercială este graduală (4 clienți în prima lună din rețeaua programului Beta Pilot validat în `A9`), accelerând prin recomandări, listarea în GitHub Marketplace și campaniile B2B de 3.000 lei/lună (2–4 clienți noi/lună), atingând **35 de clienți plătitori activi** în luna a 12-a (`mai 2028`), exact conform obiectivului **OB1**.
+
+| Luna | Clienți abonați | Venituri (lei) | Costuri variabile (lei) | Costuri fixe (lei) | Rezultat lunar (lei) | Rezultat cumulat (lei) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **iun. 2027** | 4 | 2.980 | 112 | 19.680 | -16.812 | -16.812 |
+| **iul. 2027** | 6 | 4.470 | 168 | 19.680 | -15.378 | -32.190 |
+| **aug. 2027** | 8 | 5.960 | 224 | 19.680 | -13.944 | -46.134 |
+| **sep. 2027** | 10 | 7.450 | 280 | 19.680 | -12.510 | -58.644 |
+| **oct. 2027** | 13 | 9.685 | 364 | 19.680 | -10.359 | -69.003 |
+| **noi. 2027** | 16 | 11.920 | 448 | 19.680 | -8.208 | -77.211 |
+| **dec. 2027** | 19 | 14.155 | 532 | 19.680 | -6.057 | -83.268 |
+| **ian. 2028** | 22 | 16.390 | 616 | 19.680 | -3.906 | -87.174 |
+| **feb. 2028** | 25 | 18.625 | 700 | 19.680 | -1.755 | **-88.929** |
+| **mar. 2028** | 28 | 20.860 | 784 | 19.680 | **+396** | -88.533 |
+| **apr. 2028** | 32 | 23.840 | 896 | 19.680 | **+3.264** | -85.269 |
+| **mai 2028** | 35 | 26.075 | 980 | 19.680 | **+5.415** | -79.854 |
+| **TOTAL AN 1** | **35 (final)** | **162.410** | **6.104** | **236.160** | **-79.854** | — |
+
+> **Observație:** Rezultatul lunar devine pozitiv în **luna a 10-a (martie 2028)**, la 28 de clienți plătitori. Suma pierderilor din lunile 1–9 este de **88.929 lei** (rotunjită la **90.000 lei** în dimensionarea capitalului de lucru).
+
+---
+
+## 7.4. Contul de profit și pierdere pe 3 ani
+
+### Ipoteze de evoluție pentru Anii 2 și 3:
+- **Anul 2 (`iun. 2028 – mai 2029`):** Portofoliul crește de la 35 la 120 de clienți activi (atingerea țintei **SOM** din Secțiunea 2.4 și **OB5**), cu o **medie de 80 de clienți plătitori/lună**. Se activează remunerațiile celor 5 asociați (`30.675 lei/lună` cu CAM 2,25%), bugetul de marketing crește la `4.500 lei/lună`, infrastructura cloud la `4.500 lei/lună`, iar în Anul 2 se alocă `25.000 lei` pentru certificarea **ISO/IEC 27001** (**OB4**). Deoarece veniturile (`715.200 lei` $\approx 143.040\text{ €}$) depășesc plafonul de 100.000 EUR, firma trece la **impozit pe profit de 16%**.
+- **Anul 3 (`iun. 2029 – mai 2030`):** Expansiune regională în CEE și atragere de contracte Enterprise, cu o **medie de 160 de clienți plătitori/lună**. Se angajează al doilea inginer (`+8.180 lei/lună`), iar bugetele de cloud (`6.000 lei/lună`), marketing (`6.000 lei/lună`), birou (`3.000 lei/lună`), licențe (`2.000 lei/lună`) și contabilitate/audit (`1.500 lei/lună`) sunt dimensionate corespunzător scalării. *(Pentru simplitate, exemplul nu include amortizarea contabilă).*
+
+| Indicator (lei) | Anul 1 (2027–2028) | Anul 2 (2028–2029) | Anul 3 (2029–2030) |
+| :--- | :---: | :---: | :---: |
+| **Venituri din exploatare** | 162.410 | 715.200 | 1.430.400 |
+| **Cheltuieli variabile** | 6.104 | 26.880 | 53.760 |
+| **Cheltuieli fixe** | 236.160 | 659.260 | 786.420 |
+| **Cheltuieli totale** | 242.264 | 686.140 | 840.180 |
+| **Profit brut (Venituri − Cheltuieli)** | **-79.854** | **+29.060** | **+590.220** |
+| **Impozit** *(An 1: 1% micro; An 2–3: 16% profit)* | 1.624 | 4.650 | 94.435 |
+| **Profit net** | **-81.478** | **+24.410** | **+495.785** |
+
+---
+
+## 7.5. Pragul de rentabilitate, recuperarea investiției și testul de senzitivitate
+
+### 1. Pragul de rentabilitate (Break-Even Point)
+$$\text{Prag de rentabilitate (clienți)} = \frac{\text{Costuri fixe lunare}}{\text{Preț unitar} - \text{Cost variabil unitar}} = \frac{19.680}{745 - 28} = \frac{19.680}{717} = 27{,}45 \approx \mathbf{28\text{ clienți plătitori}}$$
+- **Concluzie:** **bridg-E** atinge și depășește pragul de rentabilitate în **luna a 10-a (martie 2028)**, când ajunge la **28 de clienți activi** (rezultat lunar `+396 lei`), valoare perfect aliniată cu estimările din Business Model Canvas și analiza SWOT (`S4`).
+
+### 2. Perioada de recuperare a investiției (Payback Period)
+- **Total de recuperat:** Investiția fără capitalul de lucru (`26.500 + 7.500 + 800 = 34.800 lei`) + pierderea netă din Anul 1 (`81.478 lei`) = **116.278 lei**.
+- **Evoluția recuperării:**
+  - La finalul **Anului 2**, profitul net generat (`24.410 lei`) reduce suma rămasă de recuperat la `116.278 − 24.410 = 91.868 lei`.
+  - În **Anul 3**, profitul net lunar mediu este de `495.785 ÷ 12 = 41.315 lei/lună`. După **2,22 luni** din Anul 3 (în **luna a 3-a / august 2029**), profitul cumulat depășește `116.278 lei`.
+- **Rezultat:** Investiția inițială se recuperează integral în **2 ani și 3 luni (27 de luni)** de la lansarea comercială.
+
+### 3. Testul „ce-ar fi dacă” (Scenariu pesimist: vânzări cu 30% mai mici în Anul 1)
+- Dacă numărul de clienți lunari scade cu 30% (`3, 4, 6, 7, 9, 11, 13, 15, 18, 20, 22, 24` clienți):
+  - În luna a 12-a (`mai 2028`), firma ajunge la **24 de clienți** (sub pragul de 28), deci **pragul de rentabilitate este amânat pentru luna a 14-a (iulie 2028)**, la începutul Anului 2.
+  - Suma pierderilor cumulate din Anul 1 urcă de la `88.929 lei` la **`127.176 lei`**, ceea ce ar necesita un **capital de lucru suplimentar de 38.247 lei (~40.000 lei)**.
+- **Măsuri de atenuare:** În acest scenariu, asociații amână activarea salariilor proprii din Anul 2 până la depășirea pragului de 55 de clienți activi, reduc temporar bugetul de ads cu 30% și accesează granturi nerambursabile (Digital Europe / DNSC) sau o linie de credit bancar.
+
+---
+
+# SECȚIUNEA 8: SINTEZA PLANULUI ȘI PREGĂTIREA PREZENTĂRII FINALE (Seminar 5)
+
+## 8.1. Sinteza Planului de Afaceri (Executive Summary)
+
+**bridg-E S.R.L.** dezvoltă o platformă SaaS de **DevSecOps continuu**, adresată companiilor mici și mijlocii dezvoltatoare de software (SaaS B2B, software houses, startup-uri FinTech) din România și Europa Centrală și de Est. Problema pe care o rezolvăm este critică: IMM-urile lansează frecvent cod în producție cu vulnerabilități nerezolvate din cauza costurilor prohibitive ale uneltelor enterprise (15.000–30.000 €/an), a deficitului de specialiști în securitate (peste 340.000 de posturi neacoperite în Europa) și a zgomotului uriaș de alerte false generat de scanerele open-source, în contextul unui cost mediu al unei breșe de date de 4,88 milioane USD și al obligativității conformității cu Directiva Europeană **NIS 2**.
+
+Soluția **bridg-E** se integrează printr-un singur clic (*1-Click*) în GitHub și GitLab, scanând automat fiecare *Pull Request* în sub 90 de secunde. Noutatea tehnologică este motorul proprietar de **Reachability Analysis**, care verifică dacă funcțiile vulnerabile sunt apelate efectiv în cod, eliminând peste **80% din alertele false**, generând *Pull Requests* automate de remediere și rapoarte de conformitate NIS 2. Piața totală europeană (TAM) este estimată la **7,68 miliarde €**, piața adresabilă regională CEE (SAM) la **42,5 milioane €**, iar cota de piață țintă în Anul 2 (SOM) este de **120 de clienți activi (214.560 €/an)**.
+
+Modelul de venituri este bazat pe abonamente SaaS recurente (Starter 79 €/lună, **Pro 149 €/lună**, Enterprise 349 €/lună), completat de suport direct *Engineer-to-Engineer* în română și engleză, la o fracțiune din prețul competitorilor globali. Investiția totală necesară este de **124.800 lei** (finanțată prin **44.800 lei** aportul celor 5 asociați și **80.000 lei** de la un *Business Angel* pentru 15% din firmă). Afacerea atinge pragul de rentabilitate lunar la **28 de clienți plătitori** (luna a 10-a de la lansare, martie 2028), devine profitabilă anual din **Anul 2** (+24.410 lei profit net, urmat de +495.785 lei în Anul 3) și își recuperează integral investiția în **2 ani și 3 luni**.
+
+---
+
+## 8.2. Structura Prezentării Finale (Pitch Deck – 7 minute)
+
+| Slide | Conținut | Elemente cheie pentru **bridg-E S.R.L.** |
+| :---: | :--- | :--- |
+| **1** | **Numele afacerii, sloganul, echipa** | **bridg-E** – *„Securitate DevSecOps continuă, fără zgomot și la preț de IMM”*. Prezentarea celor 5 fondatori: **Robert Bacula** (Lead Cloud Architect), **Răzvan Iliescu** (CTO), **Horia Rusu** (Lead Backend), **Mihai Dobrescu** (Product & Growth) și **Grasu George Sebastian** (Lead Frontend & Fullstack). |
+| **2** | **Problema (cu o cifră care impresionează)** | **4,88 milioane USD** – costul mediu al unei breșe de date (IBM 2024); **76%** din aplicații au vulnerabilități cunoscute la prima scanare, iar uneltele enterprise costă **15.000–30.000 €/an**. |
+| **3** | **Soluția** | Demonstrație vizuală: integrare **1-Click** în GitHub/GitLab $\rightarrow$ scanare sub **90 secunde** $\rightarrow$ filtrare **>80% alerte false** (*Reachability Analysis*) $\rightarrow$ Auto-PR de remediere & raport **NIS 2**. |
+| **4** | **Piața (TAM / SAM / SOM)** | **TAM:** 7,68 mld. € (Europa) \| **SAM:** 42,5 mil. € (IMM-uri software CEE) \| **SOM:** 120 clienți plătitori în Anul 2 (~214.560 €/an). |
+| **5** | **Modelul de afaceri** | SaaS B2B cu abonament recurent: Starter (**79 €/lună**), **Pro (149 €/lună – pachet principal)**, Enterprise (**349 €/lună**). Trial gratuit 14 zile fără card bancar. |
+| **6** | **Concurența și ce aducem nou** | Tabel comparativ vs. Snyk / Veracode / Open-Source: de 10× mai accesibil decât enterprise, fără zgomotul alertelor false open-source, rapoarte NIS 2 native și suport *Engineer-to-Engineer* RO/EN. |
+| **7** | **Planul de lansare** | Grafic Gantt simplificat (26 de săptămâni, `feb. – iul. 2027`): Înființare (`S1–S4`) $\rightarrow$ Dezvoltare MVP (`S5–S12`) $\rightarrow$ Beta Pilot cu 10 IMM-uri (`S15–S18`) $\rightarrow$ Lansare oficială (`iunie 2027`). |
+| **8** | **Cifrele financiare** | Prag de rentabilitate la **28 clienți** (atins în luna 10); **35 clienți** la final de An 1; profit net An 2: **+24.410 lei**, An 3: **+495.785 lei**; recuperare investiție în **2 ani și 3 luni**. |
+| **9** | **Ce cerem (The Ask)** | Solicităm **80.000 lei** (investiție Business Angel) în schimbul a **15% din părțile sociale**, alăturându-se aportului nostru propriu de **44.800 lei** pentru acoperirea capitalului de lucru și accelerarea vânzărilor B2B. |
+| **10** | **Încheiere** | *„Facem securitatea cibernetică accesibilă fiecărei linii de cod lansate de IMM-urile europene.”* — Date de contact **bridg-E S.R.L.** și invitație la sesiune Q&A. |
+
+---
+
 # CORELAREA ELEMENTELOR ȘI CONCLUZII DE IMPLEMENTARE
 
-1. **Corelația Resurse – Costuri – Activități – Obiective**:
-   - Toate resursele cheie menționate în Canvas (platforma software, cei 5 asociați, serverele cloud) se regăsesc riguros în structura costurilor (chirie sediu, servere AWS, mentenanță licențe, salarii) și sunt alocate explicit în tabelul de activități (`A1`–`A12`).
-   - Activitățile zilnice de cercetare a vectorilor de atac și optimizare a algoritmului alimentează direct obiectivele SMART (`OB2`, `OB3`) și propunerea de valoare (acuratețe ridicată, alerte utile, fără timpi morți), servind cu exactitate segmentele de companii SaaS și software houses.
-   - Fiecare obiectiv SMART răspunde direct punctelor tari, punctelor slabe, oportunităților și amenințărilor din Analiza SWOT, iar registrul de riscuri (`R1`–`R10`) protejează atingerea acestora pe întreaga durată a lansării.
+1. **Corelația Resurse – Costuri – Activități – Obiective – Finanțe**:
+   - Toate resursele cheie menționate în Canvas (platforma software, cei 5 asociați, serverele cloud, capitalul investit) se regăsesc riguros atât în structura investiției (`124.800 lei`), cât și în bugetul lunar de costuri fixe (`19.680 lei/lună` în Anul 1) și tabelul de activități (`A1`–`A12`).
+   - Pragul de rentabilitate calculat matematic (**28 de clienți plătitori**) se aliniază exact cu obiectivul **OB1** (35 de clienți în Anul 1) și cu atingerea cotei **SOM** (**120 de clienți** la finalul Anului 2, **OB5**), demonstrând viabilitatea economică inclusiv în scenariul de stres (-30% vânzări).
+   - Fiecare obiectiv SMART răspunde direct elementelor din Analiza SWOT, iar registrul de riscuri (`R1`–`R10`) protejează atingerea acestora pe întreaga durată a lansării.
 2. **Respectarea normelor de conformitate universitară**:
    - Cifrele legate de TAM/SAM/SOM sunt calculate matematic și ancorate în datele oficiale emise de INS, Eurostat și asociațiile patronale (ANIS).
-   - Analiza SWOT respectă delimitarea strictă între factorii interni (controlabili de firmă) și factorii externi (necontrolabili de firmă, susținuți cu surse verificabile).
-   - Obiectivele respectă integral criteriile SMART (Doran, 1981), graficul Gantt transpune fidel planificarea pe 26 de săptămâni cu evidențierea sărbătorilor legale, iar evaluarea riscurilor respectă metodologia ISO 31000:2018 și PMBOK (ed. 7).
-   - Structura respectă în totalitate cerințele formale din ghidurile de Seminar 1, 2, 3 și 4 pentru proiectul **Antreprenoriat și Inovare (ANI)**.
+   - Analiza SWOT respectă delimitarea strictă între factorii interni și externi, obiectivele respectă criteriile SMART (Doran, 1981), graficul Gantt transpune planificarea pe 26 de săptămâni cu sărbătorile legale, iar riscurile urmează ISO 31000:2018 și PMBOK (ed. 7).
+   - Planul financiar respectă normele fiscale românești în vigoare (Legea nr. 227/2015, H.G. nr. 146/2026, regim TVA deductibil și trecerea de la microîntreprindere 1% la impozit pe profit 16% la depășirea plafonului de 100.000 EUR).
+   - Structura respectă în totalitate cerințele formale din ghidurile de **Seminar 1, 2, 3, 4 și 5** pentru proiectul **Antreprenoriat și Inovare (ANI)**.
 
 ---
 
 # BIBLIOGRAFIE
 
-1. **Doran, G. T. (1981)** – *There’s a S.M.A.R.T. way to write management's goals and objectives*, Management Review, 70(11), 35–36.
-2. **ISO (2018)** – *ISO 31000:2018 Risk management – Guidelines*, International Organization for Standardization.
-3. **Project Management Institute (2021)** – *A guide to the project management body of knowledge (PMBOK guide)* (ed. a 7-a), PMI.
-4. **IBM Security (2024)** – *Cost of a Data Breach Report 2024*.
-5. **Sonatype (2024)** – *State of the Software Supply Chain Report 2023/2024*.
-6. **Veracode (2024)** – *State of Software Security 2024*.
-7. **ISC2 (2024)** – *Cybersecurity Workforce Study 2024*.
-8. **Parlamentul European & Consiliul UE** – *Directiva (UE) 2022/2555 (NIS 2)* și *Regulamentul (UE) 2022/2554 (DORA)*.
-9. **ANIS România (2024)** – *Studiul privind impactul industriei de software și servicii IT în economia României*.
-10. **Legislație Națională** – Legea societăților nr. 31/1990 republicată, Legea nr. 227/2015 privind Codul Fiscal (cu modificările prin OUG 115/2023), Legea nr. 239/2025.
+1. **Barbu, A. (2022)** – *Antreprenoriat. Îndrumar pentru lucrări practice*, Editura POLITEHNICA PRESS.
+2. **Byers, T. H., Dorf, R. C., & Nelson, A. J. (2015)** – *Technology ventures: From idea to enterprise* (ed. a 4-a), McGraw-Hill Education.
+3. **Doran, G. T. (1981)** – *There’s a S.M.A.R.T. way to write management's goals and objectives*, Management Review, 70(11), 35–36.
+4. **ISO (2018)** – *ISO 31000:2018 Risk management – Guidelines*, International Organization for Standardization.
+5. **Project Management Institute (2021)** – *A guide to the project management body of knowledge (PMBOK guide)* (ed. a 7-a), PMI.
+6. **IBM Security (2024)** – *Cost of a Data Breach Report 2024*.
+7. **Sonatype (2024)** – *State of the Software Supply Chain Report 2023/2024*.
+8. **Veracode (2024)** – *State of Software Security 2024*.
+9. **ISC2 (2024)** – *Cybersecurity Workforce Study 2024*.
+10. **Parlamentul European & Consiliul UE** – *Directiva (UE) 2022/2555 (NIS 2)* și *Regulamentul (UE) 2022/2554 (DORA)*.
+11. **ANIS România (2024)** – *Studiul privind impactul industriei de software și servicii IT în economia României*.
+12. **Legislație Națională** – Legea societăților nr. 31/1990 republicată, Legea nr. 227/2015 privind Codul Fiscal (cu modificările ulterioare), Legea nr. 239/2025, Hotărârea Guvernului nr. 146/2026 privind stabilirea salariului de bază minim brut pe țară garantat în plată.
